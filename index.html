@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+   <meta name="description" content="Dealer Resmi Pesawat Boeing Bekas & Custom Livery – F.A.D (Fadhil Air Dealership)" />
+    <meta name="keywords" content="Jual berbagai jenis boeing" />
+    
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <title>F.A.D | Fadhil Air Dealership</title>
+</head>
+
+<!-- Modal Livery Pesawat 1 -->
+<div class="modal fade" id="modalPesawat1" tabindex="-1" aria-labelledby="modalPesawat1Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalPesawat1Label">Pilih Livery - Boeing 707-320</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <img id="preview-livery-1" src="assets/img/707320.jpg" class="img-fluid rounded" alt="Preview Livery">
+                    </div>
+                    <div class="col-md-6">
+                        <h5>Pilih Livery:</h5>
+                        <div class="list-group">
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/Pan Am.jpg')">
+                                Pan Am
+                            </button>
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/trans.jpg')">
+                                Trans World Airlines
+                            </button>
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/lufthansa.jpg')">
+                                Lufthansa
+                            </button>
+                        </div>
+                        <div class="mt-3">
+                            <strong>Livery Terpilih:</strong> <span id="selected-livery-1">Pan Am</span>
+                        </div>
+                        <h4 class="text-primary mt-3">Harga: Rp 748.800.000.000</h4>
+                    </div>
+                </div>
+            </div>
+           
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+                <button type="button" class="btn btn-success" 
+    onclick="bukaCheckout('Boeing 707-320', document.getElementById('selected-livery-1').textContent, 'Rp 748.800.000.000')">
+               Beli Sekarang
+               </button>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Livery Pesawat 2 -->
+<div class="modal fade" id="modalPesawat2" tabindex="-1" aria-labelledby="modalPesawat2Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalPesawat2Label">Pilih Livery - Boeing 717-200</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <img id="preview-livery-2" src="assets/img/newb717.jpg" class="img-fluid rounded" alt="Preview Livery">
+                    </div>
+                    <div class="col-md-6">
+                        <h5>Pilih Livery:</h5>
+                        <div class="list-group">
+                            <button type="button" class="list-group-item list-group-item-action" 
+                                    onclick="changeLivery('assets/img/airtran717.jpg', 'AirTrans Airways', 2)">
+                                AirTrans Airways
+                            </button>
+                            <button type="button" class="list-group-item list-group-item-action" 
+                                    onclick="changeLivery('assets/img/qantas.jpg', 'QantasLink', 2)">
+                                QantasLink
+                            </button>
+                            <button type="button" class="list-group-item list-group-item-action" 
+                                    onclick="changeLivery('assets/img/hawai.jpg', 'Hawaiian Airlines', 2)">
+                                Hawaiian Airlines
+                            </button>
+                        </div>
+                        <div class="mt-3">
+                            <strong>Livery Terpilih:</strong> <span id="selected-livery-2">AirTrans Airways</span>
+                        </div>
+                        <h4 class="text-primary mt-3">Harga: Rp 529.280.000.000</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+                <button type="button" class="btn btn-success" 
+                        onclick="bukaCheckout('Boeing 717-200', document.getElementById('selected-livery-2').textContent, 'Rp 529.280.000.000')">
+                    Beli Sekarang
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+           
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+                <button type="button" class="btn btn-success" 
+    onclick="bukaCheckout('Boeing 717-200', document.getElementById('selected-livery-2').textContent, 'Rp 529.280.000.000')">
+               Beli Sekarang
+               </button>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Livery Pesawat 3 -->
+<div class="modal fade" id="modalPesawat3" tabindex="-1" aria-labelledby="modalPesawat3Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalPesawat3Label">Pilih Livery - Boeing 727-200</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <img id="preview-livery-3" src="assets/img/B727-223(F)(Adv) N209TR KSAT.jpg" class="img-fluid rounded" alt="Preview Livery">
+                    </div>
+                    <div class="col-md-6">
+                        <h5>Pilih Livery:</h5>
+                        <div class="list-group">
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/continel.jpg', 'Continental Airlines', 3)">
+                                Continental Airlines
+                            </button>
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/ana.png', 'All Nippon Airways', 3)">
+                                All Nippon Airways
+                            </button>
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/varig.jpg', 'Varig', 3)">
+                                Varig
+                            </button>
+                        </div>
+                        <div class="mt-3">
+                            <strong>Livery Terpilih:</strong> <span id="selected-livery-3">Continental Airlines</span>
+                        </div>
+                        <h4 class="text-primary mt-3">Harga: Rp 384.000.000.000</h4>
+                    </div>
+                </div>
+            </div>
+
+
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+                <button type="button" class="btn btn-success" 
+    onclick="bukaCheckout('Boeing 727-200', document.getElementById('selected-livery-3').textContent, 'Rp 384.000.000.000')">
+               Beli Sekarang
+               </button>
+                
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Livery Pesawat 4 -->
+<div class="modal fade" id="modalPesawat4" tabindex="-1" aria-labelledby="modalPesawat4Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalPesawat4Label">Pilih Livery - Boeing 737-800</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <img id="preview-livery-4" src="assets/img/b737-800.jpg" class="img-fluid rounded" alt="Preview Livery">
+                    </div>
+                    <div class="col-md-6">
+                        <h5>Pilih Livery:</h5>
+                        <div class="list-group">
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/ryan.jpg', 'RyanAir', 4)">RyanAir</button>
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/china.jpg', 'China Southern Airlines', 4)">China Southern Airlines</button>
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/mexico.jpg', 'Aeroméxico', 4)">Aeroméxico</button>
+                        </div>
+                        <div class="mt-3">
+                            <strong>Livery Terpilih:</strong> <span id="selected-livery-4">RyanAir</span>
+                        </div>
+                        <h4 class="text-primary mt-3">Harga: Rp 1.697.600.000.000</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+                <button type="button" class="btn btn-success" onclick="bukaCheckout('Boeing 737-800', document.getElementById('selected-livery-4').textContent, 'Rp 1.697.600.000.000')">Beli Sekarang</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Livery Pesawat 5 -->
+<div class="modal fade" id="modalPesawat5" tabindex="-1" aria-labelledby="modalPesawat5Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalPesawat5Label">Pilih Livery - Boeing 747-400</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <img id="preview-livery-5" src="assets/img/b747.jpg" class="img-fluid rounded" alt="Preview Livery">
+                    </div>
+                    <div class="col-md-6">
+                        <h5>Pilih Livery:</h5>
+                        <div class="list-group">
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/br.jpg', 'British Airways', 5)">British Airways</button>
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/gar.jpg', 'Garuda Indonesia', 5)">Garuda Indonesia</button>
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/klm.jpg', 'KLM Royal Dutch Airlines', 5)">KLM Royal Dutch Airlines</button>
+                        </div>
+                        <div class="mt-3">
+                            <strong>Livery Terpilih:</strong> <span id="selected-livery-5">British Airways</span>
+                        </div>
+                        <h4 class="text-primary mt-3">Harga: Rp 4.160.000.000.000</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+                <button type="button" class="btn btn-success" onclick="bukaCheckout('Boeing 747-400', document.getElementById('selected-livery-5').textContent, 'Rp 4.160.000.000.000')">Beli Sekarang</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Livery Pesawat 6 -->
+<div class="modal fade" id="modalPesawat6" tabindex="-1" aria-labelledby="modalPesawat6Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalPesawat6Label">Pilih Livery - Boeing 757-200</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <img id="preview-livery-6" src="assets/img/757.jpg" class="img-fluid rounded" alt="Preview Livery">
+                    </div>
+                    <div class="col-md-6">
+                        <h5>Pilih Livery:</h5>
+                        <div class="list-group">
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/delta.jpg', 'Delta', 6)">Delta</button>
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/air ingus.jpg', 'Air Lingus', 6)">Air Lingus</button>
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/dhl.jpg', 'DHL', 6)">DHL</button>
+                        </div>
+                        <div class="mt-3">
+                            <strong>Livery Terpilih:</strong> <span id="selected-livery-6">Delta</span>
+                        </div>
+                        <h4 class="text-primary mt-3">Harga: Rp 416.000.000.000</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+                <button type="button" class="btn btn-success" onclick="bukaCheckout('Boeing 757-200', document.getElementById('selected-livery-6').textContent, 'Rp 416.000.000.000')">Beli Sekarang</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Livery Pesawat 7 -->
+<div class="modal fade" id="modalPesawat7" tabindex="-1" aria-labelledby="modalPesawat7Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalPesawat7Label">Pilih Livery - Boeing 767-300ER</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <img id="preview-livery-7" src="assets/img/767.jpg" class="img-fluid rounded" alt="Preview Livery">
+                    </div>
+                    <div class="col-md-6">
+                        <h5>Pilih Livery:</h5>
+                        <div class="list-group">
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/ameica.jpg', 'American Airline', 7)">American Airline</button>
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/can.jpg', 'Air Canada', 7)">Air Canada</button>
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/condor.jpg', 'Condor', 7)">Condor</button>
+                        </div>
+                        <div class="mt-3">
+                            <strong>Livery Terpilih:</strong> <span id="selected-livery-7">American Airline</span>
+                        </div>
+                        <h4 class="text-primary mt-3">Harga: Rp 3.153.600.000.000</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+                <button type="button" class="btn btn-success" onclick="bukaCheckout('Boeing 767-300ER', document.getElementById('selected-livery-7').textContent, 'Rp 3.153.600.000.000')">Beli Sekarang</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Livery Pesawat 8 -->
+<div class="modal fade" id="modalPesawat8" tabindex="-1" aria-labelledby="modalPesawat8Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalPesawat8Label">Pilih Livery - Boeing 777-300ER</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <img id="preview-livery-8" src="assets/img/777.jpg" class="img-fluid rounded" alt="Preview Livery">
+                    </div>
+                    <div class="col-md-6">
+                        <h5>Pilih Livery:</h5>
+                        <div class="list-group">
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/emi.jpg', 'Emirates', 8)">Emirates</button>
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/qatr.jpg', 'Qatar Airways', 8)">Qatar Airways</button>
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/turk.jpg', 'Turkish Airlines', 8)">Turkish Airlines</button>
+                        </div>
+                        <div class="mt-3">
+                            <strong>Livery Terpilih:</strong> <span id="selected-livery-8">Emirates</span>
+                        </div>
+                        <h4 class="text-primary mt-3">Harga: Rp 6.008.000.000.000</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+                <button type="button" class="btn btn-success" onclick="bukaCheckout('Boeing 777-300ER', document.getElementById('selected-livery-8').textContent, 'Rp 6.008.000.000.000')">Beli Sekarang</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Modal Livery Pesawat 9 -->
+<div class="modal fade" id="modalPesawat9" tabindex="-1" aria-labelledby="modalPesawat9Label" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="modalPesawat9Label">Pilih Livery - Boeing 787-9 Dreamliner</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="row">
+                    <div class="col-md-6">
+                        <img id="preview-livery-9" src="assets/img/787.jpg" class="img-fluid rounded" alt="Preview Livery">
+                    </div>
+                    <div class="col-md-6">
+                        <h5>Pilih Livery:</h5>
+                        <div class="list-group">
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/anew.jpg', 'Air New Zealand', 9)">Air New Zealand</button>
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/sin.jpg', 'Singapore Airlines', 9)">Singapore Airlines</button>
+                            <button type="button" class="list-group-item list-group-item-action" onclick="changeLivery('assets/img/eti.jpg', 'Etihad', 9)">Etihad</button>
+                        </div>
+                        <div class="mt-3">
+                            <strong>Livery Terpilih:</strong> <span id="selected-livery-9">Air New Zealand</span>
+                        </div>
+                        <h4 class="text-primary mt-3">Harga: Rp 4.680.000.000.000</h4>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+                <button type="button" class="btn btn-success" onclick="bukaCheckout('Boeing 787-9 Dreamliner', document.getElementById('selected-livery-9').textContent, 'Rp 4.680.000.000.000')">Beli Sekarang</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<script>
+function changeLivery(imgUrl, liveryName, modalIndex = 1) {
+    document.getElementById(`preview-livery-${modalIndex}`).src = imgUrl;
+    document.getElementById(`selected-livery-${modalIndex}`).textContent = liveryName;
+}
+</script>
+
+<script>
+// Fungsi ganti livery
+function changeLivery(imgUrl, liveryName, modalIndex = 1) {
+    document.getElementById(`preview-livery-${modalIndex}`).src = imgUrl;
+    document.getElementById(`selected-livery-${modalIndex}`).textContent = liveryName;
+}
+
+// Data sementara untuk checkout
+let selectedPesawat = {
+    nama: "Boeing 777-300ER",
+    livery: "Garuda Indonesia",
+    harga: "Rp 25.000.000.000"
+};
+
+function bukaCheckout(namaPesawat, livery, harga) {
+    // Isi hidden field
+    document.getElementById('hidden-pesawat').value = namaPesawat;
+    document.getElementById('hidden-livery').value = livery;
+    document.getElementById('hidden-harga').value = harga;
+
+    // Isi preview di modal (opsional)
+    document.getElementById('checkout-pesawat').textContent = namaPesawat;
+    document.getElementById('checkout-livery').textContent = livery;
+    document.getElementById('checkout-harga').textContent = harga;
+
+    // Tampilkan modal
+    let modalCheckout = new bootstrap.Modal(document.getElementById('modalCheckout'));
+    modalCheckout.show();
+}
+
+// Fungsi konfirmasi pembelian
+function konfirmasiPembelian() {
+    const nama = document.getElementById('nama-pembeli').value;
+    const email = document.getElementById('email-pembeli').value;
+    const telepon = document.getElementById('telepon-pembeli').value;
+
+    if (!nama || !email || !telepon) {
+        alert("Harap lengkapi semua data wajib!");
+        return;
+    }
+
+    alert(`Terima kasih, ${nama}!\n\nPesanan Anda:\n- Pesawat: ${selectedPesawat.nama}\n- Livery: ${selectedPesawat.livery}\n- Harga: ${selectedPesawat.harga}\n\nTim kami akan segera menghubungi Anda via email/telepon.\n\nEmail: ${email}\nTelepon: ${telepon}`);
+
+    // Tutup semua modal
+    let modalCheckout = bootstrap.Modal.getInstance(document.getElementById('modalCheckout'));
+    modalCheckout.hide();
+
+    let modalPesawat = document.querySelector('.modal.show');
+    if (modalPesawat) {
+        bootstrap.Modal.getInstance(modalPesawat).hide();
+    }
+
+    // Reset form
+    document.getElementById('form-checkout').reset();
+}
+</script>
+
+<!-- Modal Checkout -->
+<div class="modal fade" id="modalCheckout" tabindex="-1" aria-labelledby="modalCheckoutLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg">
+        <div class="modal-content">
+            <div class="modal-header bg-success text-white">
+                <h5 class="modal-title" id="modalCheckoutLabel">📝 Konfirmasi Pembelian</h5>
+                <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <div class="alert alert-info">
+                    <strong>Pesawat:</strong> <span id="checkout-pesawat">Boeing 777-300ER</span><br>
+                    <strong>Livery:</strong> <span id="checkout-livery">Garuda Indonesia</span><br>
+                    <strong>Harga:</strong> <span id="checkout-harga">Rp 25.000.000.000</span>
+                </div>
+
+                <!-- FORMSPREE -->
+                <form id="form-checkout" action="https://formspree.io/f/mpwyzndj" method="POST">
+                    <!-- Hidden fields untuk data pesawat -->
+                    <input type="hidden" name="pesawat" id="hidden-pesawat">
+                    <input type="hidden" name="livery" id="hidden-livery">
+                    <input type="hidden" name="harga" id="hidden-harga">
+
+                    <div class="mb-3">
+                        <label for="nama-pembeli" class="form-label">Nama Lengkap</label>
+                        <input type="text" class="form-control" name="nama" id="nama-pembeli" placeholder="Masukkan nama Anda" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="email-pembeli" class="form-label">Email</label>
+                        <input type="email" class="form-control" name="email" id="email-pembeli" placeholder="contoh@email.com" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="telepon-pembeli" class="form-label">Nomor Telepon</label>
+                        <input type="tel" class="form-control" name="telepon" id="telepon-pembeli" placeholder="081234567890" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="catatan-pembeli" class="form-label">Catatan Tambahan (Opsional)</label>
+                        <textarea class="form-control" name="catatan" id="catatan-pembeli" rows="3" placeholder="Warna tambahan, logo, dll"></textarea>
+                    </div>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Batal</button>
+                <button type="submit" class="btn btn-success">Kirim Permintaan</button>
+            </div>
+            </form>
+
+            <!-- Pesan Sukses (sembunyikan dulu) -->
+            <div id="pesan-sukses" class="text-center py-3 text-success fw-bold d-none">
+                ✅ Pembelian berhasil! Tim kami akan segera menghubungi Anda.
+            </div>
+        </div>
+    </div>
+</div>
+<body data-bs-spy="scroll" data-bs-target="#navbar-main">
+
+
+<!-- Splash Screen Video -->
+<div id="splash-screen" class="d-flex justify-content-center align-items-center">
+    <video id="opening-video" autoplay muted playsinline>
+        <source src="assets/img/logo.mp4" type="video/mp4">
+        Browser kamu tidak mendukung video.
+    </video>
+</div>
+
+    <!-- Navbar -->
+    <nav id="navbar-main" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow-sm">
+        ...
+    </nav>
+    
+
+    <!-- Konten lainnya... -->
+
+    <!-- Script JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 800, once: true });
+    </script>
+
+    <!-- Splash Screen Logic -->
+    <script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const splash = document.getElementById('splash-screen');
+        setTimeout(() => {
+            splash.classList.add('fade-out');
+            setTimeout(() => {
+                splash.style.display = 'none';
+            }, 1000);
+        }, 4000);
+    });
+    </script>
+
+
+    <!-- Navbar -->
+    <nav id="navbar-main" class="navbar navbar-expand-lg navbar-dark navbar-fad fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-airplane-engines me-2"></i> F.A.D
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a href="#hero" class="nav-link">Home</a>
+                    </li>
+                     <li class="nav-item">
+                        <a href="#pesawat" class="nav-link">Beli</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link">Tentang Kami</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#services" class="nav-link">Layanan</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#portofolio" class="nav-link">Portofolio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#team" class="nav-link">Klien</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link">Kontak</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+     <header id="hero" class="text-center d-flex align-items-center"
+        style="background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('assets/img/b777.png') left center/cover no-repeat; height: 100vh; color: white; display: flex; align-items: center; justify-content: center;">
+  <div class="container">
+        <h1 class="display-4 fw-bold mb-3">“Saatnya Terbang Lebih Tinggi dengan Boeing Impian Anda”</h1>
+        <p class="lead mb-4 px-3 px-md-5">“Mewujudkan Impian Terbang Anda dengan Armada Boeing Terbaik Dunia.”</p>
+        <a href="#contact" class="btn btn-primary btn-lg px-5 py-3 fw-bold">“Hubungi Kami"</a>
+
+        </div>
+    </header>
+
+    <!-- Pilih Pesawat Section -->
+<section id="pesawat" class="py-5 bg-light">
+    <div class="container">
+        <div class="section-title text-center mb-5">
+            <h2 class="fw-bold">Pilih Pesawat Impian Anda</h2>
+            <p class="text-muted">Klik untuk melihat detail dan pilih livery favorit Anda</p>
+        </div>
+        <div class="row g-4">
+            <!-- Pesawat 1 -->
+            <div class="col-md-6 col-lg-4" data-aos="fade-up">
+                <div class="card h-100 portfolio-card shadow-sm overflow-hidden">
+                    <img src="assets/img/707320.jpg" class="card-img-top" alt="Boeing 707">
+                    <div class="card-body">
+                        <h5 class="card-title">Boeing 707-320</h5>
+                        <p class="card-text text-muted">Jet komersial pertama Boeing, membuka era penerbangan jet jarak jauh.</p>
+                        <h4 class="text-primary fw-bold">Rp 748.800.000.000</h4>
+                        <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modalPesawat1">Pilih Livery</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pesawat 2 -->
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                <div class="card h-100 portfolio-card shadow-sm overflow-hidden">
+                    <img src="assets/img/newb717.jpg" class="card-img-top" alt="Airbus A350">
+                    <div class="card-body">
+                        <h5 class="card-title">Boeing 717-200</h5>
+                        <p class="card-text text-muted">Pesawat kecil untuk rute pendek, awalnya McDonnell Douglas DC-9, diambil alih Boeing.</p>
+                        <h4 class="text-primary fw-bold">Rp 529.280.000.000</h4>
+                        <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modalPesawat2">Pilih Livery</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pesawat 3 -->
+            <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                <div class="card h-100 portfolio-card shadow-sm overflow-hidden">
+                    <img src="assets/img/B727-223(F)(Adv) N209TR KSAT.jpg" class="card-img-top" alt="Boeing 737 MAX">
+                    <div class="card-body">
+                        <h5 class="card-title">Boeing 727-200</h5>
+                        <p class="card-text text-muted">Populer di bandara dengan landasan pendek karena punya tiga mesin di belakang.</p>
+                        <h4 class="text-primary fw-bold">Rp 384.000.000.000</h4>
+                        <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modalPesawat3">Pilih Livery</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pesawat 4 -->
+<div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="300">
+    <div class="card h-100 portfolio-card shadow-sm overflow-hidden">
+        <img src="assets/img/b737-800.jpg" class="card-img-top" alt="Boeing 737-800">
+        <div class="card-body">
+            <h5 class="card-title">Boeing 737-800</h5>
+            <p class="card-text text-muted">Pesawat komersial paling laris di dunia untuk jarak pendek-menengah.</p>
+            <h4 class="text-primary fw-bold">Rp 1.697.600.000.000</h4>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modalPesawat4">Pilih Livery</button>
+        </div>
+    </div>
+</div>
+
+<!-- Pesawat 5 - Dengan Badge "Limited" -->
+<div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="400">
+    <div class="card h-100 portfolio-card shadow-sm overflow-hidden position-relative">
+        <!-- Badge "Limited" -->
+        <div class="position-absolute top-0 start-0 bg-danger text-white px-2 py-1 m-2 rounded fw-bold" style="z-index: 10; font-size: 0.85rem;">
+            LIMITED
+        </div>
+        <img src="assets/img/b747.jpg" class="card-img-top" alt="Boeing 747-400">
+        <div class="card-body">
+            <h5 class="card-title">Boeing 747-400</h5>
+            <p class="card-text text-muted">Ikonik dengan dek atas menonjol, dulu raja langit sebelum era 787 & A380.</p>
+            <h4 class="text-primary fw-bold">Rp 4.160.000.000.000</h4>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modalPesawat5">Pilih Livery</button>
+        </div>
+    </div>
+</div>
+
+<!-- Pesawat 6 -->
+<div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="500">
+    <div class="card h-100 portfolio-card shadow-sm overflow-hidden">
+        <img src="assets/img/757.jpg" class="card-img-top" alt="Boeing 757-200">
+        <div class="card-body">
+            <h5 class="card-title">Boeing 757-200</h5>
+            <p class="card-text text-muted">Dipakai untuk rute trans-Atlantik jarak menengah, populer di Amerika & Eropa.</p>
+            <h4 class="text-primary fw-bold">Rp 416.000.000.000</h4>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modalPesawat6">Pilih Livery</button>
+        </div>
+    </div>
+</div>
+
+<!-- Pesawat 7 -->
+<div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="600">
+    <div class="card h-100 portfolio-card shadow-sm overflow-hidden">
+        <img src="assets/img/767.jpg" class="card-img-top" alt="Boeing 767-300ER">
+        <div class="card-body">
+            <h5 class="card-title">Boeing 767-300ER</h5>
+            <p class="card-text text-muted">Varian long-range yang juga dipakai untuk kargo & tanker militer (KC-46).</p>
+            <h4 class="text-primary fw-bold">Rp 3.153.600.000.000</h4>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modalPesawat7">Pilih Livery</button>
+        </div>
+    </div>
+</div>
+
+<!-- Pesawat 8 -->
+<div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="700">
+    <div class="card h-100 portfolio-card shadow-sm overflow-hidden">
+        <img src="assets/img/777.jpg" class="card-img-top" alt="Boeing 777-300ER">
+        <div class="card-body">
+            <h5 class="card-title">Boeing 777-300ER</h5>
+            <p class="card-text text-muted">Varian 777 paling populer untuk penerbangan jarak jauh internasional.</p>
+            <h4 class="text-primary fw-bold">Rp 6.008.000.000.000</h4>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modalPesawat8">Pilih Livery</button>
+        </div>
+    </div>
+</div>
+
+<!-- Pesawat 9 -->
+<div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="800">
+    <div class="card h-100 portfolio-card shadow-sm overflow-hidden">
+        <img src="assets/img/787.jpg" class="card-img-top" alt="Boeing 787-9 Dreamliner">
+        <div class="card-body">
+            <h5 class="card-title">Boeing 787-9 Dreamliner</h5>
+            <p class="card-text text-muted">Paling hemat bahan bakar, nyaman dengan teknologi modern & jendela besar.</p>
+            <h4 class="text-primary fw-bold">Rp 4.680.000.000.000</h4>
+            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modalPesawat9">Pilih Livery</button>
+        </div>
+    </div>
+</div>
+            
+        </div>
+    </div>
+ </section>
+
+    <main>
+        <!-- Tentang Kami -->
+        <section id="about" class="py-5">
+            <div class="container">
+                <div class="section-title text-center mb-5">
+                    <h2 class="fw-bold">Tentang Kami</h2>
+                    <p class="text-muted">Lebih dari sekadar agensi — kami adalah mitra digital Anda</p>
+                </div>
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <img src="assets/img/perusahaan.png"
+                            class="img-fluid rounded shadow" alt="Tim Dhil.com sedang berdiskusi" loading="lazy">
+                    </div>
+                    <div class="col-lg-6">
+                        <h3 class="fw-bold mb-4">Misi & Visi Perusahaan</h3>
+                        <p class="mb-4">
+                            Memberikan akses terhadap armada pesawat Boeing berkualitas tinggi kepada maskapai, perusahaan, dan kolektor global — dengan layanan transparan, inspeksi teknis menyeluruh, dan desain livery eksklusif yang memenuhi standar penerbangan internasional. 
+                        </p>
+                        <p class="mb-4">
+                           Visi kami adalah menjadi dealer pesawat Boeing terkemuka yang dipercaya karena keandalan, kecepatan transaksi, dan layanan purna jual terintegrasi.
+                        </p>
+                        <a href="#services" class="btn btn-outline-primary px-4 py-2">Lihat Layanan Kami</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Layanan -->
+        <section id="services" class="bg-light py-5">
+            <div class="container">
+                <div class="section-title text-center mb-5">
+                    <h2 class="fw-bold">Layanan Kami</h2>
+                    <p class="text-muted">Solusi digital lengkap untuk kebutuhan bisnis Anda</p>
+                </div>
+                <div class="row text-center g-4">
+                    <div class="col-md-4">
+                        <div class="card p-4 h-100 service-card shadow-sm">
+                            <div class="icon-wrapper mb-3">
+                                 <i class="bi bi-airplane fs-1 text-primary"></i>
+                            </div>
+                            <h4 class="card-title fw-bold">Penjualan Pesawat</h4>
+                            <p class="text-muted">Armada Boeing berkualitas tinggi, telah melalui inspeksi menyeluruh dan siap terbang sesuai regulasi penerbangan internasional.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card p-4 h-100 service-card shadow-sm">
+                            <div class="icon-wrapper mb-3">
+                                <i class="bi bi-paint-bucket fs-1 text-success"></i>
+                            </div>
+                            <h4 class="card-title fw-bold">Custom Livery & Branding</h4>
+                            <p class="text-muted">Wujudkan identitas maskapai Anda dengan desain livery eksklusif yang tahan cuaca dan disetujui oleh otoritas penerbangan.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-4">
+                        <div class="card p-4 h-100 service-card shadow-sm">
+                            <div class="icon-wrapper mb-3">
+                                <i class="bi bi-tools fs-1 text-info"></i>
+                            </div>
+                            <h4 class="card-title fw-bold">Konsultasi & Inspeksi Teknis</h4>
+                            <p class="text-muted">Tim teknisi bersertifikat siap membantu Anda memilih pesawat yang sesuai kebutuhan operasional dan anggaran.
+</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portofolio -->
+        <section id="portofolio" class="py-5">
+            <div class="container">
+                <div class="section-title text-center mb-5">
+                    <h2 class="fw-bold">Portofolio Kami</h2>
+                    <p class="text-muted">Proses & Layanan Unggulan</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 portfolio-card shadow-sm overflow-hidden">
+                            <img src="assets/img/cat.jpg" class="card-img-top" alt="Proyek E-commerce">
+                            <div class="card-body">
+                                <h5 class="card-title">Proses Pengecatan Livery</h5>
+                                <p class="card-text text-muted">Tim kami melakukan repaint livery dengan presisi tinggi, menggunakan cat tahan UV dan disetujui oleh otoritas penerbangan.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 portfolio-card shadow-sm overflow-hidden">
+                            <img src="assets/img/check.jpg" class="card-img-top" alt="Aplikasi Mobile">
+                            <div class="card-body">
+                                <h5 class="card-title">Perbaikan & Inspeksi Teknis</h5>
+                                <p class="card-text text-muted">Boeing menjalani overhaul mesin dan sistem avionik sebelum diserahkan ke klien. Semua proses sesuai standar FAA dan EASA.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6 col-lg-4">
+                        <div class="card h-100 portfolio-card shadow-sm overflow-hidden">
+                            <img src="assets/img/deliver.jpg" class="card-img-top" alt="Corporate Website">
+                            <div class="card-body">
+                                <h5 class="card-title">Serah Terima Pesawat</h5>
+                                <p class="card-text text-muted">Boeing diserahkan kepada pembeli setelah lulus semua uji terbang dan dokumentasi ekspor lengkap.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tim -->
+        <section id="team" class="bg-light py-5">
+            <div class="container">
+                <div class="section-title text-center mb-5">
+                    <h2 class="fw-bold">Klien Kami</h2>
+                    <p class="text-muted">Maskapai & kolektor global yang telah mempercayakan armada Boeing mereka kepada F.A.D</p>
+                </div>
+                <div class="row text-center g-4">
+                    <div class="col-lg-3 col-md-6">
+                        <div class="team-member p-3">
+                            <img src="assets/img/iya.jpg" alt="Ennard" class="img-fluid rounded-circle mb-3 shadow-sm">
+                            <h5 class="fw-bold">Joni Ranger</h5>
+                            <p class="text-muted mb-2">Pembeli</p>
+                             <h6 class ="text-muted mb-2">Saya sedang menikmati pemandangan dengan pesawat baru saya,sungguh menakjubkan kinerjanya F.A.D</h6>
+                            <div class="social-icons">
+                                <a href="#" class="text-dark mx-1"><i class="bi bi-airplane"></i></a>
+                                <a href="#" class="text-dark mx-1"><i class="bi bi-basket"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="team-member p-3">
+                            <img src="assets/img/k.jpg" alt="Elon" class="img-fluid rounded-circle mb-3 shadow-sm">
+                            <h5 class="fw-bold">Sam</h5>
+                            <p class="text-muted mb-2">Pembeli</p>
+                             <h6 class ="text-muted mb-2">Saya sedang menuju F.A.D untuk membeli pesawat baru</h6>
+                            <div class="social-icons">
+                                <a href="#" class="text-dark mx-1"><i class="bi bi-airplane"></i></a>
+                                <a href="#" class="text-dark mx-1"><i class="bi bi-basket"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="team-member p-3">
+                            <img src="assets/img/memelagi.png" alt="Syahdidi" class="img-fluid rounded-circle mb-3 shadow-sm">
+                            <h5 class="fw-bold">Bang Kai</h5>
+                            <p class="text-muted mb-2">Pembeli</p>
+                            <h6 class ="text-muted mb-2">Saya telah membeli B747 dan saya tidak bisa lepas darinya</h6>
+                            <div class="social-icons">
+                                <a href="#" class="text-dark mx-1"><i class="bi bi-airplane"></i></a>
+                                <a href="#" class="text-dark mx-1"><i class="bi bi-basket"></i></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-3 col-md-6">
+                        <div class="team-member p-3">
+                            <img src="assets/img/pesa.jpg" alt="Pilot" class="img-fluid rounded-circle mb-3 shadow-sm">
+                            <h5 class="fw-bold">Mr.Pilot</h5>
+                            <p class="text-muted mb-2">Pilot</p>
+                            <h6 class ="text-muted mb-2">Saya mengambil bukti foto agar pembaca dapat melihat bagaimana bagusnya kinerja pesawat ini</h6>
+                            <div class="social-icons">
+                                <a href="#" class="text-dark mx-1"><i class="bi bi-airplane"></i></a>
+                                <a href="#" class="text-dark mx-1"><i class="bi bi-basket"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hubungi Kami -->
+        <section id="contact" class="py-5">
+            <div class="container">
+                <div class="section-title text-center mb-5">
+                    <h2 class="fw-bold">Hubungi Kami</h2>
+                    <p class="text-muted">Mari berdiskusi tentang Pesanan dan model Anda</p>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <form action="#" class="p-4 p-md-5 bg-white shadow rounded">
+                            <div class="row mb-3">
+                                <div class="col-md-6">
+                                    <input type="text" class="form-control" placeholder="Nama Anda" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <input type="email" class="form-control" placeholder="Email Anda" required>
+                                </div>
+                            </div>
+
+                            <div class="mb-3">
+                                <input type="text" class="form-control" placeholder="Subjek">
+                            </div>
+                            <div class="mb-4">
+                                <textarea class="form-control" rows="5" placeholder="Pesan Anda" required></textarea>
+                            </div>
+
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-primary px-5 py-2 fw-bold">Kirim Pesan</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer py-5" style="background-color: #4671ff !important; color: #e2e8f0;">
+        <div class="container text-center">
+            <h5 class="fw-bold mb-3">F.A.D</h5>
+            <p class="mb-4">No Plane,No Gain</p>
+            <div class="social-links mb-4">
+                <a href="#" class="text-white mx-2 fs-4"><i class="bi bi-facebook"></i></a>
+                <a href="#" class="text-white mx-2 fs-4"><i class="bi bi-instagram"></i></a>
+                <a href="#" class="text-white mx-2 fs-4"><i class="bi bi-twitter"></i></a>
+                <a href="#" class="text-white mx-2 fs-4"><i class="bi bi-github"></i></a>
+                <a href="#" class="text-white mx-2 fs-4"><i class="bi bi-linkedin"></i></a>
+            </div>
+            <p class="mb-0">&copy; 2025 F.A.D. Semua Hak Cipta Dilindungi.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-kenU1KFdBIe4zVF0s0G1M5b4hcpxyD9F7jL+gGIGmJ7Ez3j5G9c67v2aM2X4l1p"
+        crossorigin="anonymous"></script>
+
+    <!-- Optional: AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+        });
+    </script>
+
+<script>
+// Fungsi buka modal checkout (sama seperti sebelumnya)
+function bukaCheckout(namaPesawat, livery, harga) {
+    document.getElementById('hidden-pesawat').value = namaPesawat;
+    document.getElementById('hidden-livery').value = livery;
+    document.getElementById('hidden-harga').value = harga;
+
+    document.getElementById('checkout-pesawat').textContent = namaPesawat;
+    document.getElementById('checkout-livery').textContent = livery;
+    document.getElementById('checkout-harga').textContent = harga;
+
+    let modal = new bootstrap.Modal(document.getElementById('modalCheckout'));
+    modal.show();
+}
+
+// Handle submit form dengan AJAX (tanpa redirect)
+document.getElementById('form-checkout').addEventListener('submit', function(e) {
+    e.preventDefault(); // Cegah redirect
+
+    const form = e.target;
+    const formData = new FormData(form);
+
+    fetch(form.action, {
+        method: 'POST',
+        body: formData,
+        headers: {
+            'Accept': 'application/json'
+        }
+    })
+    .then(response => {
+        if (response.ok) {
+            // Sembunyikan form, tampilkan pesan sukses
+            document.getElementById('form-checkout').classList.add('d-none');
+            document.getElementById('pesan-sukses').classList.remove('d-none');
+
+            // Tutup modal otomatis setelah 3 detik
+            setTimeout(() => {
+                bootstrap.Modal.getInstance(document.getElementById('modalCheckout')).hide();
+                // Reset form setelah ditutup
+                document.getElementById('form-checkout').classList.remove('d-none');
+                document.getElementById('pesan-sukses').classList.add('d-none');
+                form.reset();
+            }, 3000);
+        } else {
+            alert('Terjadi kesalahan. Silakan coba lagi.');
+        }
+    })
+    .catch(error => {
+        alert('Gagal mengirim data. Periksa koneksi internet Anda.');
+        console.error('Error:', error);
+    });
+});
+</script>
+
+</body>
+
+</html>
